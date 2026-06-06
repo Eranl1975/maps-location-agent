@@ -1,0 +1,41 @@
+{
+  "trip_name": "My Trip 2026",
+  "locations": [
+    {
+      "name": "Ben Gurion Airport",
+      "name_he": "נמל תעופה בן גוריון",
+      "category": "Airport",
+      "day": 1,
+      "day_label": "Day 1 - Departure",
+      "address": "Tel Aviv, Israel",
+      "lat": 32.0114,
+      "lng": 34.8867,
+      "notes": "נקודת יציאה",
+      "notes_en": "Departure point"
+    },
+    {
+      "name": "City Center Hotel",
+      "name_he": "מלון מרכז העיר",
+      "category": "Hotel",
+      "day": 1,
+      "day_label": "Day 1 - Arrival",
+      "address": "City Center, Destination Country",
+      "lat": null,
+      "lng": null,
+      "notes": "לינה ראשונה",
+      "notes_en": "First night accommodation"
+    },
+    {
+      "name": "Famous Landmark",
+      "name_he": "אתר תיירות מפורסם",
+      "category": "Attraction",
+      "day": 2,
+      "day_label": "Day 2 - Sightseeing",
+      "address": "Landmark Name, City, Country",
+      "lat": null,
+      "lng": null,
+      "notes": "אתר חובה",
+      "notes_en": "Must-see attraction"
+    }
+  ]
+}

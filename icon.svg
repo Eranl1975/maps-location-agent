@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="globe" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="100%" stop-color="#0277bd"/>
+    </radialGradient>
+    <radialGradient id="land" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#66bb6a"/>
+      <stop offset="100%" stop-color="#2e7d32"/>
+    </radialGradient>
+    <clipPath id="globe-clip">
+      <circle cx="56" cy="72" r="44"/>
+    </clipPath>
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="3" stdDeviation="4" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Globe base -->
+  <circle cx="56" cy="72" r="44" fill="url(#globe)" filter="url(#shadow)"/>
+
+  <!-- Continents (simplified) -->
+  <g clip-path="url(#globe-clip)" fill="url(#land)" opacity="0.9">
+    <!-- Europe/Africa -->
+    <ellipse cx="52" cy="62" rx="11" ry="18" transform="rotate(-10 52 62)"/>
+    <!-- Americas -->
+    <ellipse cx="32" cy="70" rx="8" ry="20" transform="rotate(5 32 70)"/>
+    <!-- Asia/Australia -->
+    <ellipse cx="74" cy="60" rx="14" ry="12" transform="rotate(-5 74 60)"/>
+    <ellipse cx="80" cy="82" rx="6" ry="4"/>
+  </g>
+
+  <!-- Latitude lines -->
+  <g clip-path="url(#globe-clip)" stroke="#fff" stroke-width="0.6" fill="none" opacity="0.25">
+    <ellipse cx="56" cy="72" rx="44" ry="12"/>
+    <ellipse cx="56" cy="72" rx="44" ry="30"/>
+    <line x1="12" y1="72" x2="100" y2="72"/>
+    <line x1="56" y1="28" x2="56" y2="116"/>
+  </g>
+
+  <!-- Globe outline -->
+  <circle cx="56" cy="72" r="44" fill="none" stroke="#01579b" stroke-width="2"/>
+
+  <!-- Map pin -->
+  <g filter="url(#shadow)">
+    <path d="M56 90 L56 90" fill="none"/>
+    <path d="M70 54 C70 45 62 38 54 38 C46 38 38 45 38 54 C38 65 54 80 54 80 C54 80 70 65 70 54 Z"
+          fill="#e53935" stroke="#b71c1c" stroke-width="1.5"/>
+    <circle cx="54" cy="53" r="7" fill="#fff" opacity="0.9"/>
+  </g>
+
+  <!-- Airplane -->
+  <g transform="translate(68, 20) rotate(-30)" filter="url(#shadow)">
+    <!-- Body -->
+    <path d="M0 8 C8 8 28 7 32 5 C35 3 35 0 32 -2 C28 -4 8 -5 0 -5 Z"
+          fill="#fff" stroke="#ddd" stroke-width="0.8"/>
+    <!-- Wing left -->
+    <path d="M10 1 L22 1 L18 -12 L10 -8 Z" fill="#e0e0e0" stroke="#bbb" stroke-width="0.8"/>
+    <!-- Wing right -->
+    <path d="M10 2 L22 2 L18 15 L10 11 Z" fill="#e0e0e0" stroke="#bbb" stroke-width="0.8"/>
+    <!-- Tail -->
+    <path d="M1 1 L1 -5 L-5 -8 L-5 -4 Z" fill="#e0e0e0" stroke="#bbb" stroke-width="0.8"/>
+    <path d="M1 2 L1 8 L-5 11 L-5 7 Z" fill="#e0e0e0" stroke="#bbb" stroke-width="0.8"/>
+    <!-- Window strip -->
+    <path d="M12 -1 L26 -1 L26 1.5 L12 1.5 Z" fill="#81d4fa" opacity="0.8"/>
+  </g>
+
+  <!-- Trail dots from airplane -->
+  <g fill="#4fc3f7" opacity="0.6">
+    <circle cx="65" cy="35" r="2.5"/>
+    <circle cx="60" cy="40" r="2"/>
+    <circle cx="56" cy="46" r="1.5"/>
+  </g>
+</svg>
